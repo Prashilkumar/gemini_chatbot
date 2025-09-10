@@ -33,7 +33,7 @@ Create a .env file in the project root and add your Gemini API key:
 GEMINI_API_KEY=your_api_key_here
 
 
-Save the main app code in a file called app.py (or similar).
+Save the main app code in a file called chatbot.py (or similar).
 
 
 ▶️ Run the App
@@ -58,7 +58,7 @@ Chat history will be displayed below the response.
 
 📂 Project Structure
 .
-├── app.py         # Main Streamlit application
+├── chatbot.py     # Main Streamlit application
 ├── .env           # Environment variables (contains GEMINI_API_KEY)
 ├── requirements.txt # Dependencies
 ├── README.md      # Project documentation
